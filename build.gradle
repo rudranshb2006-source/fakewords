@@ -1,0 +1,7 @@
+plugins { id 'net.minecraftforge.gradle' version '[6.0,6.2)' }
+version = '1.0.0'
+base { archivesName = 'fakewords-forge-1.20.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft { mappings channel: 'official', version: '1.20.1' }
+dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.3.0' }
+tasks.named('jar') { finalizedBy 'reobfJar' }
